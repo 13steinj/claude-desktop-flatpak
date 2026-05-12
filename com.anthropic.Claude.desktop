@@ -7,6 +7,6 @@ Type=Application
 Terminal=false
 Categories=Office;Utility;Network;
 MimeType=x-scheme-handler/claude;
-StartupWMClass=Claude
+StartupWMClass=com.anthropic.Claude
 StartupNotify=true
 Keywords=AI;Assistant;Chat;Anthropic;
